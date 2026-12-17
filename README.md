@@ -213,8 +213,8 @@ Supported interfaces and controls vary by component.
 
 Access to restricted research capabilities is subject to explicit authorisation.
 
-[NIGHTFALL](https://red-specter.co.uk/nightfall/) |
-[API Documentation](https://api.red-specter.co.uk/nightfall/docs)
+
+
 
 ---
 
