@@ -653,7 +653,7 @@ Additional sector-specific regulatory mappings are supported.
 
 RED SCORE includes integration capabilities for enterprise GRC platforms and cryptographically signed assessment reports.
 
-[RED SCORE](https://red-specter.co.uk/red-score/)
+
 
 ---
 
