@@ -921,8 +921,8 @@ Core research repositories remain private to protect intellectual property, prev
 
 Community editions are distinct from the proprietary Red Specter research ecosystem.
 
-[GitHub Profile](https://github.com/RichardBarron27) |
-[M99 Community](https://red-specter.co.uk/m99-community/)
+
+
 
 ---
 
