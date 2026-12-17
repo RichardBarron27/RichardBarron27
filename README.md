@@ -598,7 +598,7 @@ Cryptographic verification supports evidence integrity. It does not replace appr
 
 **Making AI security incidents provable.**
 
-[AI BLACK BOX](https://red-specter.co.uk/blackbox/)
+
 
 ---
 
