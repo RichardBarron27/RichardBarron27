@@ -32,7 +32,7 @@ We engineer our core security engines in-house in Python. Our work spans AI mode
 | PRION ENGINE | **Autonomous payload mutation** |
 | Autonomous offensive AI agents | **43** |
 | Documented ecosystem validation tests | **188,268+** |
-| GitHub repositories | **691+** |
+| GitHub repositories | **696** |
 | Zenodo publications and associated research records | **130+** |
 | Regulatory and assurance frameworks | **25+** |
 | AI BLACK BOX validation tests | **444** |
