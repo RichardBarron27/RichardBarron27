@@ -93,6 +93,9 @@ We build offensive technology to test defensive technology, defensive technology
 | **RSSA** | Autonomous AI security monitoring and investigation |
 | **SPECTER AUDIT** | Software quality and research validation |
 | **SPECTER CONSTELLATION** | Three coordinated autonomous agents unifying offensive intelligence, defensive assurance and regulatory compliance through shared cryptographic evidence |
+| **SPECTER KILLKEY** | Physical hardware interlock providing human-controlled emergency containment of autonomous AI agents |
+| **SPECTER DEADBOLT** | Hardware-gated backup protection against ransomware, unauthorised deletion and destructive administrative operations |
+| **SPECTER TRIDENT** | Seven-module AI runtime protection orchestrator combining context, memory, reasoning and side-channel monitoring to determine when intervention is warranted |
 
 The portfolio includes standalone products, research platforms and supporting components. Each deployment has its own integration and validation scope.
 
