@@ -4,7 +4,7 @@
 
 **Independent AI Security Research · Adversarial Engineering · Autonomous Defence · Digital Forensics · Adversarial GRC**
 
-Red Specter Security Research Ltd is an independent, self-funded British AI security research and engineering company based in Chester. We build the tools we use to challenge AI systems, the controls that protect them and the forensic technology that helps investigators establish what happened.
+Red Specter Security Research Ltd is an independent, self-funded British AI security research and engineering company. We build the tools we use to challenge AI systems, the controls that protect them and the forensic technology that helps investigators establish what happened.
 
 **What authorised the action? Where did it stop? What got through first?**
 
