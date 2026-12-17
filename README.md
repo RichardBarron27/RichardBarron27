@@ -102,7 +102,7 @@ The portfolio includes standalone products, research platforms and supporting co
 
 ## NIGHTFALL — Offensive AI Security Framework
 
-**332 proprietary tools · 284 attack layers (263 established + 21 proposed) · 37 kill-chain phases**
+**332 proprietary tools · 284 attack layers · 37 kill-chain phases**
 
 NIGHTFALL is Red Specter's proprietary offensive security framework, developed specifically to investigate the security of AI systems alongside conventional infrastructure.
 
