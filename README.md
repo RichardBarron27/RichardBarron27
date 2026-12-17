@@ -825,7 +825,7 @@ Published analyses include:
 
 Architecture analysis is distinguished from direct product testing. Findings are limited to the evidence and assessment scope documented in each publication.
 
-[Browse the TRUTH SURFACE Series](https://zenodo.org/search?q=red+specter+truth+surface)
+
 
 ---
 
