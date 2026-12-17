@@ -23,7 +23,7 @@ We engineer our core security engines in-house in Python. Our work spans AI mode
 | Metric | Portfolio snapshot |
 |---|---:|
 | NIGHTFALL proprietary offensive tools | **332** |
-| Attack layers in the reference | **284** (263 established + 21 proposed) |
+| Attack layers in the reference | **284** |
 | Kill-chain phases | **37** |
 | AI Shield defensive modules | **252** |
 | Combined NIGHTFALL tools and AI Shield modules | **584** |
