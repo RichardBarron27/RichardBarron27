@@ -4,38 +4,42 @@
 
 **Independent AI Security Research · Adversarial Engineering · Autonomous Defence · Digital Forensics · Adversarial GRC**
 
-Red Specter Security Research Ltd is a UK-based AI security research and engineering company developing proprietary offensive, defensive and forensic technology for autonomous AI systems.
+Red Specter Security Research Ltd is an independent, self-funded British AI security research and engineering company based in Chester. We build the tools we use to challenge AI systems, the controls that protect them and the forensic technology that helps investigators establish what happened.
 
-We do not wrap existing penetration-testing tools in an AI orchestration layer.
+**What authorised the action? Where did it stop? What got through first?**
 
-We engineer the tools themselves.
+Our approach starts with offensive security research. We use **NIGHTFALL** in **SPECTER BATTLE LAB** to challenge defensive assumptions, develop controls through **AI Shield** and preserve incident records with **AI BLACK BOX**. To establish whether a control worked, we compare its report with evidence from the system on the receiving end.
 
-Every Red Specter security tool is designed and developed in-house in Python. Our proprietary technology addresses the security of AI models, autonomous agents, multi-agent systems, reasoning engines, memory architectures, inference infrastructure, runtime enforcement and the security mechanisms responsible for protecting them.
+We engineer our core security engines in-house in Python. Our work spans AI models, autonomous agents, memory, inference infrastructure, runtime enforcement, hardware integrity and the systems responsible for protecting them.
 
 **While others announce. We ship.**
+
+[Portfolio](#the-red-specter-ecosystem) · [NIGHTFALL](#nightfall--offensive-ai-security-framework) · [AI Shield](#ai-shield--autonomous-ai-defence-framework) · [VANGUARD](#specter-vanguard) · [Research](#research-and-publications) · [Academy](#red-specter-academy) · [Contact](#contact)
 
 ---
 
 ## Red Specter in Numbers
 
-| Metric | Current Capability |
+| Metric | Portfolio snapshot |
 |---|---:|
-| NIGHTFALL proprietary offensive tools | **317** |
-| Documented attack layers | **251** |
+| NIGHTFALL proprietary offensive tools | **332** |
+| Attack layers in the reference | **284** (263 established + 21 proposed) |
 | Kill-chain phases | **37** |
-| AI Shield defensive modules | **239** |
+| AI Shield defensive modules | **252** |
+| Combined NIGHTFALL tools and AI Shield modules | **584** |
 | Industry verticals | **17** |
 | ARMORY payload corpus | **8,028** |
 | PRION ENGINE | **Autonomous payload mutation** |
 | Autonomous offensive AI agents | **43** |
 | Documented ecosystem validation tests | **188,268+** |
-| Published research papers on Zenodo | **127** |
+| GitHub repositories | **691+** |
+| Zenodo publications and associated research records | **130+** |
 | Regulatory and assurance frameworks | **25+** |
 | AI BLACK BOX validation tests | **444** |
 | SPECTER BATTLE LAB validation tests | **1,350** |
 | SPECTER AUDIT quality checks | **29** |
 
-*Statistics reflect the latest available internal inventories and research records as of 24 November 2026.*
+*Portfolio snapshot, 17 December 2026. The combined count covers NIGHTFALL tools and AI Shield modules only. Agent, payload and test counts are separate measures. Repository and test totals are previously reported figures. The Zenodo catalogue includes papers, technical notes, software and associated research artefacts.*
 
 ---
 
@@ -43,11 +47,9 @@ Every Red Specter security tool is designed and developed in-house in Python. Ou
 
 The cybersecurity industry is increasingly deploying AI to automate conventional security operations.
 
-Red Specter addresses a fundamentally different problem:
-
 **What happens when the AI responsible for security becomes the attack surface?**
 
-Autonomous AI systems introduce security challenges that extend beyond conventional penetration testing:
+Our research covers the following security boundaries in autonomous systems.
 
 - Agent reasoning and decision integrity.
 - Persistent memory and knowledge integrity.
@@ -82,12 +84,16 @@ We build offensive technology to test defensive technology, defensive technology
 | **FRANKENSTEIN v2.0** | Adaptive adversarial research and attack-chain composition |
 | **WARLORD PRIME** | Autonomous security assessment orchestration |
 | **SPECTER RAVEN** | Multi-agent security assessment |
-| **AI Shield FORTRESS** | Unified autonomous defensive orchestration |
-| **SENTINEL SWARM** | Adaptive autonomous threat response |
+| **SPECTER VANGUARD** | Active defence against rogue agents and coordination of scoped incident response |
+| **SPECTER FORTRESS v3.0** | Monitoring, policy-controlled containment and recovery |
+| **M999 SENTINEL SWARM v3.0** | Event correlation, containment decisions and signed incident histories |
+| **LockGate** | Pre-execution authorisation for proposed agent actions |
+| **SPECTER OVERWATCH** | Threat intelligence collection, prioritisation and review |
+| **TRUTH SURFACE** | Analysis of published AI security vendor architectures and claims |
 | **RSSA** | Autonomous AI security monitoring and investigation |
 | **SPECTER AUDIT** | Software quality and research validation |
 
-These platforms form an interconnected research and engineering ecosystem.
+The portfolio includes standalone products, research platforms and supporting components. Each deployment has its own integration and validation scope.
 
 **Attack. Defend. Investigate. Validate. Adapt.**
 
@@ -95,7 +101,7 @@ These platforms form an interconnected research and engineering ecosystem.
 
 ## NIGHTFALL — Offensive AI Security Framework
 
-**317 proprietary tools · 251 attack layers · 37 kill-chain phases**
+**332 proprietary tools · 284 attack layers (263 established + 21 proposed) · 37 kill-chain phases**
 
 NIGHTFALL is Red Specter's proprietary offensive security framework, developed specifically to investigate the security of AI systems alongside conventional infrastructure.
 
@@ -139,7 +145,7 @@ NIGHTFALL investigates security across:
 | Embodied AI | Robotics, sensors and physical-system security |
 | Emerging infrastructure | Edge AI, mobile, wireless and satellite systems |
 
-The complete 251-layer attack taxonomy is proprietary.
+The detailed NIGHTFALL taxonomy, layer identifiers and internal mappings remain proprietary. The public overview groups our research by domain.
 
 ### Selected NIGHTFALL Technologies
 
@@ -177,13 +183,23 @@ The complete 251-layer attack taxonomy is proprietary.
 | **SPECTER OCCLUSION** | Security infrastructure integrity research |
 | **SPECTER AUDIT** | Software quality and validation assurance |
 
-These are selected examples from the wider 317-tool NIGHTFALL ecosystem.
+These are selected examples from the wider 332-tool NIGHTFALL inventory.
 
 Full implementation details and restricted capabilities remain proprietary.
 
+### Hardware and AI Infrastructure Research
+
+| Technology | Research question |
+|---|---|
+| **T330 SPECTER TEMPEST** | Can we distinguish a memory fault from evidence that the host contained it? |
+| **T331 SPECTER LOOM** | Do independent controller and fabric records agree about which services remained isolated? |
+| **T332 SPECTER KEYSTONE** | Can reviewers verify key ceremonies, hardware attestation and signing-chain integrity? |
+
+These three builds extend our research into the infrastructure beneath AI systems. Where hardware or independent measurements are unavailable, the result remains **UNKNOWN**.
+
 ### Integration
 
-NIGHTFALL supports:
+Supported interfaces and controls vary by component.
 
 - Authenticated REST API integration.
 - Model Context Protocol integration.
@@ -317,7 +333,7 @@ PRION's implementation, mutation architecture and restricted research capabiliti
 
 ## AI Shield — Autonomous AI Defence Framework
 
-**239 defensive modules · 17 industry verticals**
+**252 defensive modules · 17 industry verticals**
 
 AI Shield provides runtime security for AI agents, language models and autonomous systems.
 
@@ -363,7 +379,7 @@ Rather than relying exclusively on model-level safety controls, AI Shield addres
 
 Framework references indicate intended security and assurance coverage, not independent certification.
 
-### Latest Defensive Modules
+### Defensive Modules M223–M252
 
 | Module | Name | Defensive Capability |
 |---|---|---|
@@ -384,20 +400,35 @@ Framework references indicate intended security and assurance coverage, not inde
 | M237 | ATOMIC ACTION VERIFIER | Agent action verification |
 | M238 | PHANTOM-EMBED SENTINEL | Embedding and ingestion integrity |
 | M239 | ZERO-DAY DISCOVERY SENTINEL | Unauthorised adversarial research behaviour detection |
+| M240 | TASK AUTHORITY CONTROLLER | Checks actions against the task a human authorised |
+| M241 | BYOVD-HARDENER | Monitors vulnerable Windows drivers and endpoint protection |
+| M242 | SYSCALL-GUARDIAN | Reviews Linux audit events and changes to system hardening |
+| M243 | AI-ANOMALY-DETECTOR | Identifies suspicious code patterns and behavioural anomalies |
+| M244 | INDIRECT-INJECTION-HARDENER | Inspects documents, retrieval content and tool responses for indirect prompt injection |
+| M245 | EDGE-GUARDIAN | Correlates edge device inventories and telemetry with vulnerability intelligence |
+| M246 | SUPPLY-CHAIN-GUARDIAN | Checks npm packages and lockfiles for supply-chain risks |
+| M247 | SWARM-ANOMALY-DETECTOR | Correlates agent events to identify suspicious coordinated behaviour |
+| M248 | ZERO-TRUST-VALIDATOR | Validates identity assertions, delegation and trust policies |
+| M249 | CONTAINER-GUARDIAN | Assesses Kubernetes workload identity, permissions and runtime controls |
+| M250 | HARDWARE-GUARDIAN | Compares Linux hardware and firmware state with authenticated baselines |
+| M251 | TRUSTBOUNDARY-GUARDIAN | Monitors enterprise trust relationships and access across services |
+| M252 | BOOTKIT-GUARDIAN | Checks the Linux boot chain for unexpected changes |
 
 ### M19 — Agent Runtime Protection
 
-M19 provides runtime monitoring and security enforcement across AI agent environments.
+M19 checks whether an agent has valid authority for a proposed action before it executes. M240 adds a task-level question. Does that action still serve the purpose the operator approved?
 
-It correlates defensive signals from the wider AI Shield ecosystem and supports policy-driven intervention.
+For example, authority to read a customer’s address does not grant permission to change it.
+
+### LockGate
+
+LockGate is a separate pre-execution authorisation product. It evaluates proposed actions against the applicable policy at the point where the host application hands off the request. Coverage depends on which actions the application routes through the gate.
 
 ### M99 — Doomsday Protocol
 
 M99 is Red Specter's graduated emergency containment and agent termination framework.
 
-Designed to address rogue, compromised or uncontrolled autonomous AI systems.
-
-Capabilities include:
+Its design addresses rogue, compromised or uncontrolled autonomous AI systems through the following controls.
 
 - Six-level graduated response.
 - Seven-layer termination architecture.
@@ -408,28 +439,71 @@ Capabilities include:
 - Operator-controlled emergency intervention.
 - Cryptographic audit logging.
 
-### M999 — SENTINEL SWARM
+### M999 — SENTINEL SWARM v3.0
 
-Autonomous defensive orchestration and adaptive threat response.
+M999 starts in observation mode. It separates a decision to contain an incident from the evidence that containment actually took effect.
 
-SENTINEL SWARM coordinates:
+| Role | Responsibility |
+|---|---|
+| S-01 Commander | Applies policy, scope and operator holds |
+| S-02 Scout | Receives timestamped events with source attribution |
+| S-03 Hunter | Correlates activity across assets, identities, sessions and time |
+| S-04 Interceptor | Issues authorised containment requests and checks executor acknowledgements |
+| S-05 Forensic | Signs incident histories and checks outcome evidence |
 
-- Threat detection.
-- Defensive planning.
-- Containment.
-- Threat hunting.
-- Isolation.
-- Recovery validation.
-- Adaptive defence.
-- Continuous reporting.
+**Release validation.** Red Specter recorded 405 passing tests on both Python 3.11 and 3.13 and a 29/29 SPECTER AUDIT v1.3.0 quality result for the M999 release candidate. These results apply to that build.
+
+**Detection study.** Across 12 synthetic scenarios repeated three times, M999 flagged 12 of 18 positive cases and 3 of 18 benign cases. The six missed cases and three false alarms support keeping a human reviewer involved.
+
+**Containment exercise · 15 December 2026.** A separate verifier with its own signing key checked one disposable service’s message delivery.
+
+| Phase | Receiving-side observation |
+|---|---|
+| Before | A fresh test message arrived. |
+| During | The delivery destination was unavailable and the new message was absent. |
+| After restoration | A different test message arrived. |
+
+The diagnostic channel stayed open throughout. This exercise established interruption and recovery of the delivery path only. Whole-host isolation and network containment were outside its scope.
 
 ### AI Shield FORTRESS
 
-FORTRESS brings together the AI Shield defensive ecosystem under a unified orchestration architecture.
+**SPECTER FORTRESS v3.0** brings together monitoring, alert correlation, policy-controlled containment and restoration. Operators select controls appropriate to the service and its dependencies.
 
-It provides coordinated security monitoring, alert correlation and policy-driven response across the 239-module defensive framework.
+On 9 December 2026, Red Specter demonstrated file-integrity monitoring, containment and restoration in an isolated WordPress environment. M999 supplied local AI analysis while FORTRESS retained enforcement authority. AI BLACK BOX verified and indexed 32 FORTRESS records in its first collection.
 
 [AI Shield Live Demo](https://shield.red-specter.co.uk)
+
+---
+
+## SPECTER VANGUARD
+
+### Active defence first. Independent containment second. Evidence throughout.
+
+VANGUARD coordinates incident response inside an authorised estate. Its design brings together five components.
+
+| Component | Role |
+|---|---|
+| **T23 BLADE RUNNER** | Hunter-killer component designed to identify and stop rogue AI agents within scope |
+| **T24 PROXY WAR** | Specialist research into trust and coordination in multi-agent systems |
+| **T28 SPECTER JUSTICE** | Specialist research into adversarial AI infrastructure |
+| **M999 SENTINEL SWARM** | Fallback containment decisions and scoped requests |
+| **AI BLACK BOX** | Evidence preservation and incident reconstruction |
+
+The read-only Control Centre separates demonstration data from authenticated reporting. It shows incident timelines, component health and the evidence behind reported outcomes.
+
+**Proof of Stopping** follows an attempt through the policy decision, enforcement action and observed outcome. A signed acknowledgement records what the executor reported. An independent check establishes what happened at the receiving system.
+
+**Open assurance work** covers consistent two-operator approval across all active response paths and independent evidence matching for every claimed outcome. The M999 delivery exercise does not establish end-to-end VANGUARD performance against a live threat.
+
+BATTLE LAB provides an independent environment for controlled validation. FORTRESS and LockGate remain separate products.
+
+---
+
+## SPECTER OVERWATCH
+
+### Threat Intelligence
+
+OVERWATCH collects and organises vulnerability and threat intelligence for analyst review. It helps prioritise emerging risks by bringing together advisories, known exploitation reports and research observations. Investigators still need local evidence to establish whether a particular service was affected.
 
 ---
 
@@ -579,7 +653,7 @@ These results relate to the documented experimental configuration and should not
 
 SPECTER AUDIT provides a structured software quality and validation process across Red Specter's proprietary ecosystem.
 
-**29 quality and validation checks.**
+**Version 1.3.0 · 29 quality and validation checks.**
 
 Its purpose is to distinguish functioning, validated implementations from unsupported claims and incomplete research prototypes.
 
@@ -591,7 +665,7 @@ The audit architecture supports:
 - Security control verification.
 - Evidence integrity.
 - Machine-readable audit reporting.
-- Ed25519 and ML-DSA-65 signed audit certificates.
+- Optional Ed25519 signing of JSON audit reports.
 
 Individual audit results are recorded against the relevant software release.
 
@@ -625,7 +699,7 @@ Autonomous security agents must remain accountable to security controls.
 
 ## Research and Publications
 
-**127 research papers published on Zenodo.**
+**130+ Zenodo records across publications and associated research artefacts.**
 
 Red Specter's research programme investigates offensive AI security, autonomous defence, agentic trust, digital forensics and adversarial assurance.
 
@@ -637,7 +711,7 @@ Our research is supported by controlled experimentation, proprietary tooling and
 |---|---|---|
 | RS-2026-002 | Offensive Security in the AGI Era | [DOI](https://doi.org/10.5281/zenodo.21362168) |
 | RS-2026-003 | NIGHTFALL Attack Surface Taxonomy | [DOI](https://doi.org/10.5281/zenodo.21462689) |
-| RS-2026-004 | SPECTER OBLIVION Vendor Assessment | [DOI](https://doi.org/10.5281/zenodo.21503251) |
+| RS-2026-004 | SPECTER OBLIVION Vendor Assessment | [DOI](https://doi.org/10.5281/zenodo.21504836) |
 | RS-2026-008 | MCP Registry Supply Chain Security | [DOI](https://doi.org/10.5281/zenodo.21697031) |
 | RS-2026-009 | MCP Ecosystem Collapse | [DOI](https://doi.org/10.5281/zenodo.21706038) |
 | RS-2026-018 | Agent Data Injection | [DOI](https://doi.org/10.5281/zenodo.21803053) |
@@ -654,6 +728,10 @@ Our research is supported by controlled experimentation, proprietary tooling and
 | RS-2026-063 | Empirical Measurement of LLM Package Hallucination Risk | [DOI](https://doi.org/10.5281/zenodo.22276701) |
 | RS-2026-064 | The Shifted Kill Chain | [DOI](https://doi.org/10.5281/zenodo.22295827) |
 | RS-2026-065 | MCP Monoculture | [DOI](https://doi.org/10.5281/zenodo.22649218) |
+| RS-2026-105 | The Defence Is the Attack Surface | [DOI](https://doi.org/10.5281/zenodo.24304832) |
+| RS-2026-106 | The Tempo Gap | [DOI](https://doi.org/10.5281/zenodo.24335006) |
+| RS-2026-108 | Autonomous Governance Deadlock | [DOI](https://doi.org/10.5281/zenodo.24512469) |
+| RS-2026-109 | The Authority Gap | [DOI](https://doi.org/10.5281/zenodo.24588682) |
 
 ### Recent Research Directions
 
@@ -781,7 +859,7 @@ Public research publications do not constitute a release of the underlying sourc
 
 Selected community projects are made available separately under their applicable licences.
 
-Core research repositories remain private.
+Core research repositories remain private to protect intellectual property, prevent uncontrolled distribution and sustain our self-funded research. We welcome independent evaluation under agreed access and confidentiality arrangements.
 
 ---
 
@@ -815,6 +893,22 @@ Red Specter maintains operator accountability, controlled execution boundaries a
 
 ---
 
+## Red Specter Academy
+
+**Learn the threats. Test the controls. Prove the evidence.**
+
+Red Specter Academy is our proposed education programme for agentic AI security. The proposed **Red Specter Certified Agentic Security Professional (RCASP)** pathway progresses from introductory concepts to a supervised research project.
+
+| Level | Proposed learning time | Focus |
+|---|---:|---|
+| RCASP-F · Foundation | 40 hours | AI security fundamentals, defensive architecture and evidence, with no prior qualification required |
+| RCASP-P · Practitioner | 80 hours | Controlled laboratory work, defensive validation and practical assessment |
+| RCASP-X · Expert | 120 hours | Research design, independent evaluation, responsible disclosure and a capstone project |
+
+The programme is in development. Accreditation and formal delivery arrangements are prospective. We welcome university and research institute partners interested in curriculum review and independent evaluation.
+
+---
+
 ## Commercial and Research Engagements
 
 Red Specter welcomes discussions concerning:
@@ -835,7 +929,9 @@ Red Specter welcomes discussions concerning:
 
 **Red Specter Security Research Ltd**
 
-United Kingdom
+Richard Barron · Founder & CTO
+
+Chester, United Kingdom · Company No. 17106988
 
 **Email:** [richard@red-specter.co.uk](mailto:richard@red-specter.co.uk)
 
@@ -855,11 +951,11 @@ United Kingdom
 ---
 
 <p align="center">
-  <strong>317 Tools · 251 Attack Layers · 37 Kill-Chain Phases</strong>
+  <strong>332 Tools · 284 Attack Layers (21 Proposed) · 37 Kill-Chain Phases</strong>
 </p>
 
 <p align="center">
-  <strong>239 Defensive Modules · 17 Industry Verticals</strong>
+  <strong>252 Defensive Modules · 17 Industry Verticals</strong>
 </p>
 
 <p align="center">
@@ -867,7 +963,7 @@ United Kingdom
 </p>
 
 <p align="center">
-  <strong>188,268+ Validation Tests · 127 Research Papers</strong>
+  <strong>188,268+ Validation Tests · 130+ Zenodo Records</strong>
 </p>
 
 <p align="center">
@@ -887,5 +983,5 @@ United Kingdom
 </p>
 
 <p align="center">
-  <sub>Last updated: 24 November 2026</sub>
+  <sub>Last updated: 17 December 2026</sub>
 </p>
