@@ -739,7 +739,7 @@ Autonomous security agents must remain accountable to security controls.
 
 **The AI police force is policed.**
 
-[RSSA](https://red-specter.co.uk/rssa/) |
+
 [RS-2026-031](https://doi.org/10.5281/zenodo.21936998)
 
 ---
