@@ -976,9 +976,9 @@ Red Specter welcomes discussions concerning:
 
 **Red Specter Security Research Ltd**
 
-Richard Barron · Founder & CTO
+Richard B · Founder & CTO
 
-Chester, United Kingdom · Company No. 17106988
+United Kingdom · Company No. 17106988
 
 **Email:** [richard@red-specter.co.uk](mailto:richard@red-specter.co.uk)
 
