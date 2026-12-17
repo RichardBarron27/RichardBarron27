@@ -792,7 +792,7 @@ Our research is supported by controlled experimentation, proprietary tooling and
 - Adaptive adversarial validation.
 - Cryptographic evidence and post-quantum assurance.
 
-[Browse Red Specter Research on Zenodo](https://zenodo.org/search?q=red+specter)
+
 
 ---
 
