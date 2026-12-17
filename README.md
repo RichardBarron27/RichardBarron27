@@ -985,15 +985,7 @@ Chester, United Kingdom · Company No. 17106988
 | Resource | Link |
 |---|---|
 | Corporate Website | [red-specter.co.uk](https://red-specter.co.uk) |
-| NIGHTFALL | [Offensive AI Security](https://red-specter.co.uk/nightfall/) |
-| NIGHTFALL API | [API Documentation](https://api.red-specter.co.uk/nightfall/docs) |
-| AI Shield | [Runtime Defence](https://shield.red-specter.co.uk) |
-| AI BLACK BOX | [AI Incident Forensics](https://red-specter.co.uk/blackbox/) |
-| RED SCORE | [Adversarial GRC](https://red-specter.co.uk/red-score/) |
-| RSSA | [Autonomous Security Agent](https://red-specter.co.uk/rssa/) |
-| M99 | [Community Containment](https://red-specter.co.uk/m99-community/) |
-| Research | [Zenodo Publications](https://zenodo.org/search?q=red+specter) |
-| GitHub | [RichardBarron27](https://github.com/RichardBarron27) |
+
 
 ---
 
