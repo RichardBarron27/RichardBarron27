@@ -86,7 +86,7 @@ We build offensive technology to test defensive technology, defensive technology
 | **SPECTER RAVEN** | Multi-agent security assessment |
 | **SPECTER VANGUARD** | Active defence against rogue agents and coordination of scoped incident response |
 | **SPECTER FORTRESS v3.0** | Monitoring, policy-controlled containment and recovery |
-| **M999 SENTINEL SWARM v3.0** | Event correlation, containment decisions and signed incident histories |
+| **M999 SENTINEL SWARM v3.0** | Autonomous five-agent defensive threat-hunting swarm designed to detect, pursue, intercept and contain hostile AI agents, with independent outcome verification and cryptographically signed forensic evidence | |
 | **LockGate** | Pre-execution authorisation for proposed agent actions |
 | **SPECTER OVERWATCH** | Threat intelligence collection, prioritisation and review |
 | **TRUTH SURFACE** | Analysis of published AI security vendor architectures and claims |
