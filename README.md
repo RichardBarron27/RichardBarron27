@@ -92,6 +92,7 @@ We build offensive technology to test defensive technology, defensive technology
 | **TRUTH SURFACE** | Analysis of published AI security vendor architectures and claims |
 | **RSSA** | Autonomous AI security monitoring and investigation |
 | **SPECTER AUDIT** | Software quality and research validation |
+| **SPECTER CONSTELLATION** | Three coordinated autonomous agents unifying offensive intelligence, defensive assurance and regulatory compliance through shared cryptographic evidence |
 
 The portfolio includes standalone products, research platforms and supporting components. Each deployment has its own integration and validation scope.
 
