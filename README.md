@@ -473,6 +473,52 @@ On 9 December 2026, Red Specter demonstrated file-integrity monitoring, containm
 
 [AI Shield Live Demo](https://shield.red-specter.co.uk)
 
+## SPECTER CONSTELLATION
+
+### Three Autonomous Agents. One Evidence Chain.
+
+**Offensive Intelligence · Defensive Assurance · Regulatory Compliance**
+
+SPECTER CONSTELLATION brings together three specialist AI agents that assess an organisation's offensive exposure, defensive capability and regulatory obligations through a shared cryptographic evidence architecture.
+
+| Agent | Responsibility |
+|---|---|
+| 🔴 **SPECTER AGENT RED** | Offensive intelligence, adversarial assessment planning and exposure analysis using NIGHTFALL |
+| 🔵 **SPECTER AGENT BLUE** | Defensive coverage mapping, control assessment and capability gap identification using AI Shield |
+| ⚪ **SPECTER AGENT WHITE** | Regulatory compliance mapping, evidence assessment and identification of unmet obligations |
+
+### Integrated Assessment
+
+The three agents work against the same assessment scope, allowing offensive findings to be cross-referenced against defensive capabilities and regulatory requirements.
+
+- Coordinated multi-agent assessment.
+- Offensive-to-defensive coverage mapping.
+- Regulatory obligation identification.
+- Cross-agent evidence correlation.
+- Shared cryptographic evidence architecture.
+- Identifiable gaps between claimed and demonstrated security.
+
+### Evidence Architecture
+
+- Ed25519 digital signatures.
+- ML-DSA-65 post-quantum signatures.
+- SHA-256 Merkle trees.
+- RFC 3161 trusted timestamping.
+- Cross-agent evidence provenance.
+
+### Published Research
+
+The first integrated planning and assessment run was conducted against Red Specter's own enterprise-representative AI deployment, covering 14 deployment-specific surfaces and four regulatory frameworks.
+
+The assessment produced three evidence packages with published SHA-256 hashes. These initial packages were unsigned.
+
+[RS-2026-081 — The SPECTER Constellation Architecture](https://doi.org/10.5281/zenodo.22962988) |
+[RS-2026-082 — First Integrated Planning and Assessment Run](https://doi.org/10.5281/zenodo.23018092)
+
+**What can attack you? What can defend you? Can you prove compliance?**
+
+**RED. BLUE. WHITE. One Constellation.**
+
 ---
 
 ## SPECTER VANGUARD
