@@ -94,8 +94,9 @@ We build offensive technology to test defensive technology, defensive technology
 | **SPECTER AUDIT** | Software quality and research validation |
 | **SPECTER CONSTELLATION** | Three coordinated autonomous agents unifying offensive intelligence, defensive assurance and regulatory compliance through shared cryptographic evidence |
 | **SPECTER KILLKEY** | Physical hardware interlock providing human-controlled emergency containment of autonomous AI agents |
+| **SPECTER TRUEGATE** | Hardware-backed Zero Standing Authority architecture providing temporary, action-specific execution authorisation |
 | **SPECTER DEADBOLT** | Hardware-gated backup protection against ransomware, unauthorised deletion and destructive administrative operations |
-| **SPECTER TRIDENT** | Seven-module AI runtime protection orchestrator combining context, memory, reasoning and side-channel monitoring to determine when intervention is warranted |
+| **SPECTER TRIDENT** | Seven-module runtime protection orchestrator combining context, memory, reasoning and side-channel monitoring to determine when intervention is warranted |
 
 The portfolio includes standalone products, research platforms and supporting components. Each deployment has its own integration and validation scope.
 
@@ -546,6 +547,91 @@ The read-only Control Centre separates demonstration data from authenticated rep
 **Open assurance work** covers consistent two-operator approval across all active response paths and independent evidence matching for every claimed outcome. The M999 delivery exercise does not establish end-to-end VANGUARD performance against a live threat.
 
 BATTLE LAB provides an independent environment for controlled validation. FORTRESS and LockGate remain separate products.
+
+## Red Specter Hardware Enforcement Stack
+
+### Physical Authority Over Digital Autonomy
+
+Red Specter is developing a three-pillar hardware enforcement architecture designed to preserve human authority over autonomous systems and critical infrastructure.
+
+### SPECTER KILLKEY — Physical Kill Switch
+
+A hardware presence interlock designed to give human operators direct physical control over autonomous AI agent execution.
+
+- Physical USB-based authority.
+- Continuous hardware presence verification.
+- Agent containment upon key removal.
+- Cryptographically recorded enforcement events.
+
+[RS-2026-087 — Hardware Presence as Kill-Switch Authentication](https://doi.org/10.5281/zenodo.23768038)
+
+### SPECTER TRUEGATE — Zero Standing Authority
+
+Hardware-backed execution authorisation designed to eliminate permanent execution privileges for high-consequence autonomous operations.
+
+- Action-specific authorisation.
+- Time-limited execution authority.
+- Cryptographic intent verification.
+- Hardware-backed human control.
+- Automatic authority expiry.
+
+### SPECTER DEADBOLT — Backup Infrastructure Protection
+
+Hardware-gated protection for backup infrastructure, designed to preserve recovery capability during ransomware and destructive security incidents.
+
+- Hardware-authorised snapshot deletion.
+- Retention policy protection.
+- Backup credential protection.
+- Destructive configuration change controls.
+- Continued routine backup operations without physical key presence.
+
+[RS-2026-088 — Hardware-Gated Backup Control Planes](https://doi.org/10.5281/zenodo.23768198)
+
+### Hardware Enforcement Research
+
+[RS-2026-091 — Hardware Enforcement of Agentic Authority: Why Software Kill Switches Fail](https://doi.org/10.5281/zenodo.23965401)
+
+**Human authority must remain enforceable, even when the intelligence being governed is compromised.**
+
+---
+
+## SPECTER TRIDENT
+
+### Autonomous Agent Runtime Protection Orchestrator
+
+SPECTER TRIDENT provides the decision-making intelligence behind agent runtime protection, coordinating seven specialist AI Shield modules.
+
+TRIDENT evaluates behavioural integrity against signed baselines and combines multiple independent monitoring signals to determine whether intervention is warranted.
+
+| Module | Responsibility |
+|---|---|
+| M70 | Context Trust Scoring |
+| M116 | Memory Integrity Monitoring |
+| M120 | Reasoning Drift Detection |
+| M232 | Side-Channel Monitoring |
+| M5 | Policy Enforcement |
+| M19 | Runtime Intervention Authorisation |
+| M99 | Emergency Termination |
+
+TRIDENT supports three policy outcomes:
+
+- **PERMIT** — Continue authorised operation.
+- **ESCALATE** — Increase scrutiny and monitoring.
+- **DENY** — Initiate the intervention authorisation process.
+
+### Relationship with LockGate
+
+TRIDENT provides the decision-making intelligence.
+
+LockGate provides the control and enforcement infrastructure.
+
+AI BLACK BOX provides the forensic evidence architecture.
+
+Together, these technologies are designed to support continuous runtime assurance, accountable intervention and independently reviewable incident evidence.
+
+[RS-2026-084 — Attestation-Based Detection of Conviction Attacks on AI Agents](https://doi.org/10.5281/zenodo.23078138)
+
+[Upstream State Attestation — Closing the Pre-Authorisation Integrity Gap](https://doi.org/10.5281/zenodo.23209378)
 
 ---
 
